@@ -1,0 +1,511 @@
+Student_ID,Gender,Age,Parental_Education,Internet_Access,Extra_Classes,Attendance_Percentage,Study_Hours_Per_Week,Previous_Marks,Assignment_Marks,Internal_Assessment_Marks,Final_Exam_Marks
+SECC001,Male,22,Postgraduate,Yes,No,92.4,11.5,55.6,63.9,66.7,58.3
+SECC002,Male,20,Graduate,No,No,81.2,5.1,35.0,47.0,44.5,32.0
+SECC003,Male,18,Graduate,Yes,No,71.5,11.0,75.5,72.3,71.9,57.5
+SECC004,Female,22,Graduate,Yes,No,63.7,16.2,71.4,71.6,68.6,61.6
+SECC005,Female,21,Postgraduate,Yes,No,35.0,6.1,24.3,25.1,31.2,20.2
+SECC006,Female,18,Graduate,No,Yes,64.2,9.3,39.0,56.2,43.1,49.7
+SECC007,Male,19,Postgraduate,Yes,No,100.0,14.3,42.2,66.1,73.6,60.9
+SECC008,Female,18,High School,Yes,No,79.4,8.5,50.0,50.5,54.4,52.9
+SECC009,Male,22,Graduate,Yes,Yes,69.8,14.4,68.7,70.4,60.8,68.6
+SECC010,Female,18,Graduate,Yes,Yes,77.3,10.6,43.1,58.7,41.7,47.1
+SECC011,Male,21,High School,Yes,Yes,62.8,7.6,68.7,58.7,59.0,56.9
+SECC012,Male,20,High School,No,No,76.2,19.4,70.5,84.0,78.8,70.8
+SECC013,Female,20,Postgraduate,Yes,No,77.4,8.9,62.3,68.1,57.9,60.9
+SECC014,Male,22,Graduate,Yes,No,80.1,6.4,57.9,73.8,76.9,58.8
+SECC015,Male,22,High School,Yes,Yes,86.8,7.5,50.2,81.0,64.2,51.0
+SECC016,Male,18,High School,Yes,Yes,75.9,4.3,43.6,54.7,39.1,42.3
+SECC017,Female,18,High School,No,No,85.0,,55.5,66.8,61.7,65.8
+SECC018,Female,18,Graduate,Yes,No,64.1,7.4,49.8,45.3,51.6,41.1
+SECC019,Female,21,Postgraduate,Yes,No,89.8,11.7,66.0,77.5,73.6,67.5
+SECC020,Female,20,Postgraduate,Yes,No,93.7,13.7,40.7,68.0,44.2,55.5
+SECC021,Male,18,Graduate,Yes,No,64.5,12.1,43.4,58.5,48.6,39.7
+SECC022,Male,19,Graduate,Yes,No,63.2,10.7,25.5,46.9,57.8,40.7
+SECC023,Male,20,High School,Yes,No,96.2,15.9,71.7,78.3,73.2,65.5
+SECC024,Male,21,Postgraduate,Yes,No,73.2,13.4,51.4,,38.0,45.7
+SECC025,Male,19,High School,Yes,Yes,89.5,1.0,45.6,49.1,67.3,53.1
+SECC026,Male,22,High School,Yes,Yes,69.5,8.5,57.3,45.7,54.6,52.2
+SECC027,Male,22,Postgraduate,Yes,Yes,94.4,2.5,71.4,74.6,65.0,59.4
+SECC028,Female,21,Postgraduate,Yes,Yes,79.1,12.1,59.3,45.3,57.4,59.4
+SECC029,Male,20,High School,Yes,Yes,80.7,12.0,46.2,,70.0,57.8
+SECC030,Female,22,Graduate,Yes,No,95.2,16.8,65.8,65.4,60.1,67.2
+SECC031,Male,21,Graduate,No,Yes,81.7,21.7,91.0,94.7,93.2,92.4
+SECC032,Female,20,High School,Yes,No,63.8,10.9,51.1,52.2,51.6,42.5
+SECC033,Female,20,High School,No,No,68.8,7.5,54.2,,48.9,45.9
+SECC034,Female,22,,Yes,No,77.3,11.1,34.6,50.9,45.8,41.5
+SECC035,Male,20,Graduate,Yes,No,,10.2,78.3,66.9,58.7,48.9
+SECC036,Male,18,Graduate,Yes,Yes,102.0,13.8,65.2,81.0,80.5,66.6
+SECC037,Female,22,Graduate,Yes,No,69.6,15.2,58.5,56.2,45.3,60.9
+SECC038,Female,18,High School,Yes,Yes,84.8,6.4,30.6,62.9,32.9,42.8
+SECC039,Male,21,Postgraduate,Yes,No,46.0,12.6,36.1,41.3,43.2,28.9
+SECC040,Female,21,Graduate,Yes,Yes,70.3,15.7,75.4,70.0,67.4,60.3
+SECC041,Male,20,Postgraduate,Yes,Yes,60.8,8.6,64.3,74.5,65.5,55.1
+SECC042,Male,18,High School,Yes,No,69.4,16.7,69.0,71.7,64.0,71.0
+SECC043,Male,20,Graduate,Yes,No,75.7,12.5,46.7,70.6,43.7,48.4
+SECC044,Female,22,Postgraduate,Yes,No,75.1,12.0,57.7,58.1,64.1,61.8
+SECC045,Female,19,High School,Yes,No,73.7,7.9,66.3,51.8,55.7,53.5
+SECC046,Male,21,High School,No,Yes,75.2,7.7,56.6,56.1,53.8,54.1
+SECC047,Female,22,High School,No,No,82.2,10.8,55.6,76.9,65.1,50.6
+SECC048,Female,22,High School,Yes,Yes,65.9,14.0,52.7,66.7,72.1,63.2
+SECC049,Male,20,Graduate,Yes,Yes,86.8,8.4,69.0,71.2,52.1,58.9
+SECC050,Female,19,High School,Yes,Yes,83.6,13.1,58.8,54.8,61.4,65.2
+SECC051,Female,21,High School,Yes,Yes,81.5,6.1,48.4,71.9,46.4,45.3
+SECC052,Female,20,Graduate,No,Yes,85.0,11.7,59.4,59.9,64.1,62.0
+SECC053,Male,21,High School,Yes,No,72.7,7.9,29.1,56.2,31.9,36.6
+SECC054,Female,21,High School,Yes,Yes,96.9,21.2,47.6,84.8,38.4,65.4
+SECC055,Male,21,Graduate,Yes,Yes,72.9,3.6,38.3,59.8,51.4,43.4
+SECC056,Male,19,High School,Yes,No,69.7,16.0,41.0,59.3,42.4,46.5
+SECC057,Female,21,High School,Yes,Yes,66.5,11.0,45.8,53.9,32.7,41.3
+SECC058,Female,20,High School,Yes,No,71.4,16.6,82.8,61.8,80.2,78.4
+SECC059,Female,22,High School,Yes,No,58.4,9.4,47.7,45.9,51.7,46.9
+SECC060,Female,21,Graduate,Yes,No,70.6,15.4,68.5,62.1,78.4,60.2
+SECC061,Female,22,High School,No,No,67.6,6.1,27.0,32.3,34.3,32.3
+SECC062,Female,22,High School,Yes,Yes,78.2,16.7,51.0,72.8,51.4,56.2
+SECC063,Male,22,Postgraduate,Yes,Yes,77.3,9.4,51.7,66.0,68.0,50.1
+SECC064,Female,21,Postgraduate,No,No,70.2,17.6,55.8,70.0,74.9,66.9
+SECC065,Male,20,High School,Yes,No,89.1,9.9,59.1,68.6,75.9,52.2
+SECC066,Male,18,High School,No,No,87.7,12.7,62.5,70.3,60.1,65.7
+SECC067,Female,19,Graduate,Yes,Yes,72.7,5.3,41.6,65.7,51.4,43.3
+SECC068,Female,20,Postgraduate,Yes,No,66.7,11.9,49.2,55.7,50.7,46.3
+SECC069,Male,21,Postgraduate,Yes,Yes,85.9,19.6,73.0,76.3,53.7,74.7
+SECC070,Female,20,High School,Yes,Yes,77.2,10.2,41.0,58.7,56.5,53.1
+SECC071,Female,20,High School,Yes,Yes,54.3,6.9,36.0,43.3,52.3,33.4
+SECC072,Male,18,Graduate,Yes,No,70.2,3.2,36.5,38.5,44.2,36.7
+SECC073,Female,21,Postgraduate,Yes,Yes,74.7,7.7,43.6,36.8,54.6,46.1
+SECC074,Male,20,Postgraduate,Yes,No,68.3,5.1,62.4,63.7,61.4,42.6
+SECC075,Female,18,High School,Yes,No,78.7,7.2,47.0,64.3,56.8,46.6
+SECC076,Female,19,Graduate,Yes,No,104.0,13.7,56.5,56.7,64.4,60.3
+SECC077,Female,22,High School,Yes,No,88.8,15.9,48.8,59.4,45.5,64.0
+SECC078,Female,18,Graduate,No,No,90.4,24.0,64.6,66.2,52.2,74.2
+SECC079,Female,20,Postgraduate,No,Yes,76.0,9.9,48.9,51.0,73.3,48.9
+SECC080,Female,20,Graduate,Yes,Yes,78.6,16.7,52.8,52.0,62.5,63.2
+SECC081,Male,18,High School,Yes,No,51.5,13.2,70.2,66.2,48.1,56.5
+SECC082,Male,18,Graduate,Yes,Yes,60.3,8.7,44.0,56.1,51.0,47.8
+SECC083,Male,22,,Yes,Yes,71.1,12.0,53.4,48.4,48.6,55.7
+SECC084,Female,20,Postgraduate,Yes,Yes,62.5,10.3,44.4,57.4,50.1,48.1
+SECC085,Female,19,High School,Yes,Yes,78.5,8.5,36.2,58.6,43.6,44.5
+SECC086,Male,18,Postgraduate,Yes,Yes,100.0,10.4,51.0,76.7,74.1,61.6
+SECC087,Male,20,High School,Yes,Yes,60.9,3.5,31.5,54.3,46.5,25.1
+SECC088,Female,21,High School,Yes,No,66.8,4.1,61.8,57.0,64.6,49.1
+SECC089,Female,21,High School,Yes,Yes,80.8,15.1,55.3,62.5,64.7,63.2
+SECC090,Male,18,High School,Yes,No,95.7,,58.5,73.2,69.7,65.1
+SECC091,Female,21,High School,Yes,No,65.5,10.0,55.3,68.6,54.9,42.8
+SECC092,Female,22,Graduate,Yes,Yes,78.3,10.8,43.7,66.4,71.4,58.8
+SECC093,Female,19,High School,Yes,No,94.1,13.5,47.4,61.5,56.9,67.2
+SECC094,Female,18,High School,Yes,No,57.5,11.6,48.7,65.0,56.0,47.0
+SECC095,Female,22,High School,Yes,No,54.3,3.8,32.3,42.6,15.9,22.8
+SECC096,Female,20,High School,Yes,Yes,64.8,12.9,36.5,52.1,27.4,43.1
+SECC097,Female,21,Postgraduate,Yes,Yes,64.3,14.8,37.4,54.0,45.4,57.4
+SECC098,Female,19,Postgraduate,Yes,Yes,80.5,10.7,41.7,46.3,45.2,43.1
+SECC099,Male,19,High School,Yes,No,80.5,16.4,72.0,52.2,45.8,62.0
+SECC100,Male,19,Graduate,Yes,No,52.4,14.3,33.9,61.8,46.8,36.7
+SECC101,Male,19,Graduate,Yes,No,80.0,15.1,48.9,60.9,46.5,50.4
+SECC102,Female,20,Postgraduate,Yes,No,75.5,17.0,82.4,61.2,83.1,71.9
+SECC103,Male,18,High School,No,No,,12.8,58.5,54.6,52.1,63.6
+SECC104,Female,22,High School,Yes,No,72.4,15.2,56.1,75.0,65.5,67.9
+SECC105,Male,20,Graduate,Yes,Yes,64.8,3.7,38.8,48.7,50.1,40.5
+SECC106,Male,22,Postgraduate,No,No,81.0,13.6,61.4,56.6,46.2,53.8
+SECC107,Male,20,Graduate,Yes,Yes,80.1,2.5,44.3,64.3,35.5,53.9
+SECC108,Female,19,Graduate,Yes,Yes,79.4,6.6,51.3,50.7,49.7,46.6
+SECC109,Male,20,High School,Yes,No,61.2,19.0,66.1,61.8,69.6,59.4
+SECC110,Female,18,Graduate,Yes,No,74.1,10.5,26.4,46.1,21.5,24.7
+SECC111,Female,22,Postgraduate,Yes,Yes,66.6,18.8,63.5,68.1,45.4,68.4
+SECC112,Female,21,High School,No,No,79.7,10.4,56.8,68.9,65.4,60.8
+SECC113,Male,18,Graduate,No,Yes,57.7,4.3,45.8,60.6,38.8,50.3
+SECC114,Female,20,Graduate,Yes,Yes,74.4,6.3,33.9,48.9,32.7,30.9
+SECC115,Female,20,Graduate,Yes,Yes,67.5,11.6,51.3,65.4,39.4,57.0
+SECC116,Male,19,Graduate,Yes,No,59.5,10.0,50.8,52.2,39.4,42.1
+SECC117,Male,18,Graduate,Yes,No,84.9,16.7,78.9,66.2,59.7,72.9
+SECC118,Female,21,Postgraduate,Yes,Yes,78.8,9.4,42.9,63.5,63.3,44.1
+SECC119,Female,19,Graduate,Yes,Yes,76.5,65.0,81.3,79.8,69.7,81.1
+SECC120,Male,20,High School,Yes,Yes,90.9,6.0,46.1,68.0,68.1,58.6
+SECC121,Male,19,High School,Yes,Yes,66.5,10.5,43.7,54.8,34.3,43.6
+SECC122,Male,21,High School,Yes,No,77.2,11.5,58.0,64.3,52.1,56.8
+SECC123,Female,18,High School,Yes,No,79.9,8.2,63.6,58.3,70.9,52.5
+SECC124,Male,19,High School,Yes,No,75.3,13.3,83.6,76.0,74.2,66.0
+SECC125,Male,20,Graduate,No,Yes,84.9,12.3,68.9,71.5,63.2,63.5
+SECC126,Male,20,High School,Yes,No,71.7,10.7,68.3,66.5,57.5,47.0
+SECC127,Male,21,High School,Yes,Yes,78.1,22.6,60.5,94.6,85.3,81.7
+SECC128,Male,18,Graduate,Yes,Yes,85.6,7.6,48.3,47.4,53.2,56.5
+SECC129,Male,20,High School,Yes,No,61.7,8.3,48.0,56.8,37.3,36.4
+SECC130,Female,21,Graduate,No,No,45.3,1.0,48.6,56.7,36.5,31.0
+SECC131,Female,19,Postgraduate,No,No,92.0,6.0,40.6,61.3,53.8,45.4
+SECC132,Male,18,Graduate,Yes,No,97.8,6.4,28.5,70.2,33.6,43.0
+SECC133,Male,22,High School,Yes,No,74.4,9.5,65.5,65.1,62.5,52.7
+SECC134,Male,21,High School,Yes,No,53.7,16.7,51.5,59.0,47.7,44.5
+SECC135,Female,21,Graduate,Yes,No,66.0,6.6,34.9,39.4,43.0,39.7
+SECC136,Male,21,Graduate,Yes,Yes,68.3,14.3,47.4,47.9,49.9,51.0
+SECC137,Male,21,High School,Yes,Yes,75.3,12.1,47.3,67.0,56.3,64.4
+SECC138,Female,21,,Yes,Yes,67.5,13.3,74.4,75.9,62.5,64.7
+SECC139,Male,20,Graduate,Yes,Yes,91.4,15.6,85.0,86.8,89.3,77.8
+SECC140,Male,18,High School,Yes,Yes,94.9,18.3,97.3,100.0,92.0,97.8
+SECC141,Male,20,Graduate,Yes,No,61.4,19.8,50.9,63.2,62.2,59.9
+SECC142,Male,19,High School,Yes,No,79.2,1.0,43.7,49.9,42.1,40.2
+SECC143,Female,21,High School,Yes,No,89.0,1.0,15.0,64.3,22.1,32.9
+SECC144,Female,20,Postgraduate,Yes,Yes,79.1,9.2,63.6,68.3,51.4,53.9
+SECC145,Male,22,High School,Yes,No,68.6,9.0,32.4,47.0,54.5,38.9
+SECC146,Male,20,Graduate,Yes,Yes,72.6,13.1,49.1,,47.7,51.0
+SECC147,Male,20,Graduate,Yes,Yes,,11.6,45.0,48.9,61.0,46.9
+SECC148,Female,22,High School,Yes,Yes,56.3,8.9,61.1,65.1,45.1,47.5
+SECC149,Male,20,Postgraduate,No,Yes,82.6,18.3,69.7,70.7,72.5,79.3
+SECC150,Male,19,High School,Yes,Yes,72.4,16.0,52.5,64.1,75.5,63.5
+SECC151,Female,19,High School,Yes,No,95.6,11.4,49.1,62.8,48.4,47.6
+SECC152,Male,22,Postgraduate,Yes,No,69.4,72.0,48.4,56.5,25.0,35.7
+SECC153,Male,21,Graduate,Yes,No,86.8,8.0,33.6,40.1,45.7,49.5
+SECC154,Male,18,Graduate,Yes,Yes,61.7,7.3,45.0,46.4,39.2,39.8
+SECC155,Female,20,,Yes,No,82.2,14.0,52.5,64.2,55.4,52.8
+SECC156,Female,19,High School,Yes,No,87.5,15.9,70.5,86.2,75.6,69.8
+SECC157,Female,21,Graduate,Yes,Yes,67.0,11.3,59.7,64.6,57.0,48.1
+SECC158,Male,18,High School,Yes,No,82.4,20.1,57.4,66.3,61.4,71.7
+SECC159,Female,21,High School,Yes,No,87.1,1.0,52.8,64.1,49.3,42.4
+SECC160,Female,21,Graduate,Yes,No,67.1,1.7,38.1,42.9,41.4,38.3
+SECC161,Male,19,High School,Yes,Yes,53.0,3.2,57.2,44.7,29.8,36.8
+SECC162,Male,18,High School,Yes,No,72.5,7.6,36.4,46.7,39.3,44.6
+SECC163,Male,21,High School,Yes,Yes,75.7,15.2,86.2,93.6,79.8,78.6
+SECC164,Female,19,Graduate,Yes,Yes,68.5,2.2,55.3,57.7,31.4,44.6
+SECC165,Male,22,Graduate,Yes,Yes,78.9,8.7,75.9,75.7,63.1,67.3
+SECC166,Male,21,Postgraduate,Yes,No,53.2,4.9,36.6,59.5,39.6,34.7
+SECC167,Female,22,High School,Yes,Yes,62.4,24.4,70.5,91.8,61.2,75.0
+SECC168,Male,20,High School,Yes,Yes,83.0,20.1,60.8,53.2,59.2,65.9
+SECC169,Female,22,Graduate,Yes,Yes,69.5,8.8,54.6,53.6,51.5,59.5
+SECC170,Male,18,High School,Yes,No,47.6,9.3,49.5,52.4,43.5,34.0
+SECC171,Male,19,Graduate,Yes,No,81.7,4.2,44.6,49.5,53.2,42.5
+SECC172,Female,18,Postgraduate,Yes,No,81.0,3.5,50.5,58.6,73.3,48.7
+SECC173,Female,21,Graduate,No,Yes,66.1,9.3,49.1,53.6,43.4,48.2
+SECC174,Male,20,Graduate,Yes,Yes,56.0,3.4,39.8,37.0,38.9,30.6
+SECC175,Female,19,Postgraduate,Yes,No,79.4,7.4,34.2,52.4,37.2,40.1
+SECC176,Female,19,High School,Yes,Yes,80.6,4.2,46.3,64.8,61.1,48.1
+SECC177,Male,21,Postgraduate,Yes,No,100.0,11.5,85.6,85.2,92.9,70.8
+SECC178,Female,18,Graduate,Yes,No,81.3,12.1,60.0,68.5,62.2,58.3
+SECC179,Male,20,Graduate,Yes,No,79.7,12.4,48.1,66.2,40.0,44.1
+SECC180,Female,21,Postgraduate,Yes,No,75.5,13.6,57.3,61.8,62.2,48.0
+SECC181,Male,19,Graduate,No,No,90.9,8.3,64.1,94.3,84.8,66.4
+SECC182,Male,19,Graduate,Yes,Yes,83.9,15.4,51.1,67.2,57.7,63.4
+SECC183,Female,19,High School,Yes,No,87.9,6.4,45.1,44.8,60.0,49.7
+SECC184,Female,20,Graduate,Yes,Yes,75.2,16.6,80.2,64.9,63.7,73.3
+SECC185,Male,19,Graduate,No,No,73.1,12.0,57.0,51.9,48.1,41.1
+SECC186,Female,19,High School,No,Yes,77.6,8.6,82.5,77.7,76.4,61.7
+SECC187,Male,20,Graduate,Yes,Yes,85.5,10.0,54.0,64.3,45.2,64.6
+SECC188,Female,18,Graduate,No,No,87.0,9.6,38.4,47.7,39.4,38.4
+SECC189,Female,20,High School,No,Yes,64.8,10.3,33.5,62.7,45.3,45.9
+SECC190,Female,18,High School,Yes,Yes,78.8,14.5,85.9,83.3,61.7,69.3
+SECC191,Female,18,Graduate,No,No,87.2,22.2,77.1,86.7,69.4,78.2
+SECC192,Female,19,High School,Yes,Yes,72.5,15.1,41.3,52.2,43.7,47.1
+SECC193,Female,19,High School,Yes,No,84.7,8.9,39.6,51.5,51.3,48.5
+SECC194,Female,18,Graduate,Yes,Yes,57.8,18.0,73.2,74.2,67.4,67.4
+SECC195,Male,22,High School,Yes,Yes,61.9,16.9,29.7,50.2,49.0,44.1
+SECC196,Female,19,High School,Yes,Yes,63.4,17.6,44.5,36.3,48.5,45.4
+SECC197,Female,22,Graduate,Yes,No,53.4,7.1,61.4,63.6,62.8,48.2
+SECC198,Male,22,High School,No,No,63.6,5.8,65.7,56.3,48.6,40.1
+SECC199,Female,22,Postgraduate,Yes,Yes,65.9,17.7,42.8,58.7,56.1,56.7
+SECC200,Female,22,Postgraduate,No,No,73.1,5.8,54.0,53.4,45.4,56.9
+SECC201,Male,18,Graduate,Yes,No,89.8,5.9,52.2,63.1,69.0,59.8
+SECC202,Male,19,Postgraduate,Yes,No,79.6,12.3,72.7,75.2,65.1,67.1
+SECC203,Male,21,Postgraduate,Yes,No,65.1,13.1,57.3,62.0,60.7,52.9
+SECC204,Female,20,High School,Yes,No,78.3,12.1,48.4,73.6,73.3,46.8
+SECC205,Female,18,Graduate,Yes,No,78.3,,25.9,50.5,30.5,23.3
+SECC206,Female,20,High School,Yes,No,65.0,7.8,67.6,57.5,50.8,55.9
+SECC207,Female,22,Graduate,Yes,No,62.2,5.7,39.2,47.8,44.5,31.3
+SECC208,Male,22,Graduate,Yes,Yes,76.7,4.0,38.5,53.4,16.4,31.6
+SECC209,Female,19,High School,Yes,Yes,69.6,19.1,49.0,57.1,44.7,55.6
+SECC210,Male,19,High School,No,No,110.0,11.5,48.8,56.0,50.9,45.3
+SECC211,Male,19,Postgraduate,Yes,Yes,80.0,60.0,64.7,78.1,67.3,63.0
+SECC212,Male,19,High School,Yes,Yes,77.7,5.5,19.2,56.8,43.8,35.9
+SECC213,Female,19,High School,Yes,Yes,64.8,10.2,59.9,,52.6,49.3
+SECC214,Male,19,High School,No,Yes,73.7,6.6,46.9,71.0,39.1,42.1
+SECC215,Male,20,Graduate,Yes,No,72.2,1.0,43.0,51.2,48.9,32.1
+SECC216,Male,18,Postgraduate,Yes,No,67.1,7.3,70.9,70.8,66.8,57.8
+SECC217,Male,19,Graduate,Yes,No,61.2,4.2,59.0,65.3,60.0,43.9
+SECC218,Female,19,Graduate,Yes,Yes,89.6,4.2,71.4,76.6,76.4,62.8
+SECC219,Female,18,High School,Yes,No,71.4,5.2,56.9,54.6,60.4,49.9
+SECC220,Female,22,,Yes,Yes,61.6,15.2,35.2,41.0,34.4,42.0
+SECC221,Female,21,Graduate,Yes,No,73.9,10.2,59.0,60.2,53.1,50.4
+SECC222,Female,22,Postgraduate,Yes,No,,17.4,48.9,60.3,71.2,64.8
+SECC223,Female,20,Graduate,Yes,No,51.7,13.3,53.0,60.8,38.6,47.5
+SECC224,Male,18,Graduate,No,No,54.7,11.8,52.2,41.6,38.1,40.6
+SECC225,Female,22,Graduate,Yes,No,66.3,7.2,64.2,52.6,49.5,47.8
+SECC226,Female,20,Graduate,Yes,No,93.1,13.9,59.1,,58.4,58.0
+SECC227,Female,21,Graduate,Yes,No,90.4,20.6,86.2,90.5,83.4,79.0
+SECC228,Male,19,Graduate,Yes,No,92.9,13.1,79.4,87.9,81.4,78.2
+SECC229,Male,20,Graduate,Yes,Yes,59.6,11.4,42.7,68.5,55.4,50.4
+SECC230,Female,20,Graduate,Yes,No,62.4,12.8,51.0,59.3,38.4,47.9
+SECC231,Female,19,Postgraduate,Yes,Yes,74.3,4.9,32.4,51.0,26.3,36.4
+SECC232,Male,20,Graduate,Yes,Yes,74.0,4.5,45.9,47.2,36.5,40.9
+SECC233,Female,21,High School,Yes,No,83.5,6.5,58.2,56.0,74.4,57.9
+SECC234,Male,18,High School,Yes,No,79.4,14.4,63.0,,67.6,68.5
+SECC235,Female,18,Graduate,No,Yes,75.8,10.6,40.4,47.3,45.3,51.2
+SECC236,Male,22,Graduate,Yes,Yes,74.8,5.8,51.6,46.9,43.0,44.7
+SECC237,Male,20,Graduate,Yes,Yes,74.9,5.8,15.0,40.0,19.3,34.7
+SECC238,Female,22,Graduate,Yes,No,84.1,,51.2,60.9,52.6,55.5
+SECC239,Female,21,High School,Yes,Yes,53.4,11.1,33.3,40.8,56.3,43.9
+SECC240,Male,21,Graduate,No,No,48.9,16.7,47.8,50.2,53.8,48.2
+SECC241,Male,22,Graduate,Yes,No,83.1,14.6,39.1,64.1,38.2,50.1
+SECC242,Female,21,Graduate,Yes,No,88.6,6.3,63.9,56.5,61.5,51.2
+SECC243,Male,19,Graduate,Yes,No,56.9,14.2,32.2,30.4,21.7,36.5
+SECC244,Female,20,High School,Yes,Yes,48.9,4.9,23.8,50.8,16.3,38.1
+SECC245,Female,19,Graduate,No,Yes,,21.0,91.6,88.8,93.0,87.4
+SECC246,Female,19,Graduate,Yes,No,80.4,8.1,30.3,44.8,48.4,39.9
+SECC247,Male,21,Postgraduate,Yes,Yes,90.8,6.4,34.5,40.6,52.1,43.1
+SECC248,Male,18,Graduate,Yes,Yes,89.9,7.5,84.8,76.5,77.9,69.0
+SECC249,Female,21,High School,Yes,Yes,85.0,17.5,95.1,92.0,93.2,94.9
+SECC250,Male,20,Graduate,Yes,Yes,60.9,,43.7,57.3,42.7,32.5
+SECC251,Female,19,Graduate,Yes,No,74.5,14.4,44.1,49.8,53.0,47.4
+SECC252,Male,18,High School,Yes,No,74.2,18.7,55.8,64.5,55.9,51.5
+SECC253,Female,21,Postgraduate,Yes,No,72.6,11.7,76.3,84.2,63.8,59.3
+SECC254,Male,22,High School,Yes,No,94.1,9.9,36.2,35.8,46.7,36.8
+SECC255,Female,21,High School,Yes,No,94.5,7.1,59.0,70.6,64.2,60.6
+SECC256,Female,20,High School,Yes,No,92.0,10.1,71.1,62.7,58.7,75.6
+SECC257,Male,21,High School,Yes,No,67.8,15.6,73.5,67.8,64.1,61.0
+SECC258,Male,20,Postgraduate,Yes,No,83.7,9.9,65.2,61.4,54.3,48.0
+SECC259,Male,19,Graduate,Yes,Yes,82.4,18.5,45.8,70.3,60.5,67.0
+SECC260,Male,19,High School,No,No,74.7,5.4,34.9,52.5,43.8,33.4
+SECC261,Male,19,Graduate,Yes,Yes,88.7,14.9,43.2,42.5,48.9,61.4
+SECC262,Male,22,High School,Yes,Yes,81.8,10.8,45.6,53.9,39.8,48.1
+SECC263,Female,21,High School,Yes,Yes,85.2,15.2,54.1,66.8,55.6,58.4
+SECC264,Female,18,High School,Yes,Yes,80.5,7.6,39.3,55.6,55.8,46.8
+SECC265,Male,22,Graduate,Yes,Yes,81.9,12.0,54.7,71.4,58.0,62.8
+SECC266,Male,18,High School,Yes,No,60.9,13.0,69.2,76.2,59.6,56.2
+SECC267,Male,20,Graduate,Yes,No,77.6,7.6,48.8,68.7,42.8,43.3
+SECC268,Female,18,High School,No,Yes,71.5,14.9,66.2,63.1,72.7,63.9
+SECC269,Male,19,Graduate,Yes,No,62.2,14.1,49.4,45.7,59.5,42.6
+SECC270,Male,21,Postgraduate,Yes,Yes,94.5,13.7,74.7,61.1,64.9,72.6
+SECC271,Male,22,High School,Yes,No,91.8,16.1,41.0,60.5,56.5,47.4
+SECC272,Female,22,,No,Yes,92.4,18.3,60.3,,67.0,67.5
+SECC273,Male,22,Postgraduate,No,Yes,78.4,9.1,44.5,66.4,52.3,54.3
+SECC274,Female,19,Graduate,Yes,No,100.0,17.9,98.3,93.8,85.7,89.6
+SECC275,Male,18,Graduate,Yes,No,83.2,12.1,86.4,79.8,73.5,73.9
+SECC276,Male,22,High School,Yes,No,80.0,12.1,62.9,41.9,81.9,59.8
+SECC277,Male,22,High School,Yes,No,60.5,6.4,34.1,41.8,46.4,39.5
+SECC278,Male,19,Graduate,Yes,No,75.4,15.5,39.8,65.9,36.7,52.5
+SECC279,Female,18,Postgraduate,Yes,Yes,82.0,,65.0,70.4,75.4,71.4
+SECC280,Male,21,High School,Yes,Yes,62.9,10.7,69.2,46.8,47.7,58.0
+SECC281,Male,18,Graduate,No,Yes,77.6,17.6,67.9,76.9,73.6,74.8
+SECC282,Male,18,Graduate,No,Yes,67.3,1.0,29.5,43.4,25.3,25.6
+SECC283,Female,22,High School,No,Yes,,4.3,51.9,83.7,75.9,53.8
+SECC284,Male,20,High School,Yes,No,87.9,15.7,54.9,70.5,71.8,65.8
+SECC285,Female,18,High School,Yes,Yes,71.1,8.5,43.2,53.8,42.7,47.3
+SECC286,Female,21,Graduate,Yes,No,76.6,,56.4,60.3,49.7,57.1
+SECC287,Female,19,Graduate,Yes,No,,5.7,66.7,70.5,58.8,48.7
+SECC288,Female,20,Graduate,Yes,No,74.0,11.0,44.6,80.4,54.8,45.6
+SECC289,Female,22,High School,No,No,62.8,19.3,52.7,64.9,43.9,56.0
+SECC290,Male,19,Graduate,Yes,Yes,73.9,14.5,60.6,48.0,49.6,56.8
+SECC291,Female,21,Graduate,Yes,Yes,66.7,11.1,39.6,61.7,61.7,39.8
+SECC292,Female,22,Graduate,Yes,No,62.9,9.4,57.2,70.7,53.5,50.7
+SECC293,Male,20,Graduate,Yes,No,88.2,12.9,79.0,88.2,70.3,61.4
+SECC294,Male,22,High School,Yes,Yes,68.8,1.0,15.0,31.8,16.1,15.7
+SECC295,Female,20,Graduate,Yes,Yes,55.3,11.6,38.5,,56.6,52.6
+SECC296,Female,20,High School,Yes,No,75.4,15.2,55.4,71.1,62.6,67.6
+SECC297,Female,22,High School,Yes,No,88.3,4.6,57.1,87.4,65.8,48.9
+SECC298,Male,21,,Yes,Yes,86.0,7.1,48.4,53.8,50.1,48.6
+SECC299,Male,22,Graduate,Yes,No,79.4,1.4,24.7,40.9,37.4,29.0
+SECC300,Female,21,Graduate,Yes,No,77.9,7.5,56.8,63.1,54.5,59.1
+SECC301,Male,21,High School,Yes,Yes,74.5,15.6,80.6,,75.1,70.3
+SECC302,Female,19,Postgraduate,Yes,No,57.2,1.0,35.1,36.7,39.1,23.9
+SECC303,Female,19,Postgraduate,Yes,Yes,83.7,15.9,65.8,49.7,74.8,75.6
+SECC304,Male,22,High School,Yes,No,78.7,13.6,47.2,55.6,43.4,47.8
+SECC305,Female,21,Graduate,Yes,No,89.9,9.7,54.7,66.4,50.1,57.6
+SECC306,Male,19,High School,Yes,Yes,83.4,1.0,25.8,48.6,43.7,27.4
+SECC307,Male,19,Postgraduate,No,No,73.0,5.7,53.3,73.7,63.9,48.3
+SECC308,Male,21,High School,Yes,No,68.2,19.8,74.5,73.9,55.0,57.5
+SECC309,Female,18,High School,Yes,No,75.1,1.0,64.0,78.0,64.6,44.3
+SECC310,Female,18,Graduate,No,Yes,86.2,13.8,87.7,82.9,68.5,80.1
+SECC311,Male,21,High School,Yes,No,79.1,8.6,59.0,80.8,65.8,56.0
+SECC312,Female,19,Graduate,Yes,No,71.6,,47.8,68.0,56.9,52.4
+SECC313,Female,21,,Yes,No,86.6,12.3,83.1,92.0,76.4,68.9
+SECC314,Female,20,High School,Yes,Yes,72.4,13.9,61.5,66.3,55.7,58.6
+SECC315,Female,22,Graduate,Yes,No,72.8,15.6,68.6,73.8,65.2,64.8
+SECC316,Female,20,Postgraduate,Yes,No,78.1,18.5,47.3,62.3,47.3,60.4
+SECC317,Female,22,Graduate,Yes,No,71.9,10.3,60.6,59.7,43.3,36.7
+SECC318,Female,22,Graduate,Yes,No,75.5,10.9,51.1,58.2,52.1,45.7
+SECC319,Male,19,High School,Yes,Yes,83.5,6.8,73.2,90.9,75.4,67.1
+SECC320,Male,22,High School,Yes,Yes,58.2,80.0,35.5,45.4,42.9,41.9
+SECC321,Male,21,,Yes,No,74.2,9.5,52.0,72.9,52.5,52.1
+SECC322,Female,18,Graduate,Yes,No,91.0,8.0,57.5,72.4,57.9,57.1
+SECC323,Female,18,Graduate,Yes,Yes,68.5,13.8,81.1,81.7,74.1,68.8
+SECC324,Female,19,Postgraduate,Yes,No,56.1,5.8,70.8,66.6,52.5,45.2
+SECC325,Male,18,High School,Yes,No,63.7,16.6,76.2,59.3,76.3,63.9
+SECC326,Male,19,Graduate,Yes,Yes,79.6,17.2,70.7,74.0,64.3,75.7
+SECC327,Male,22,High School,Yes,Yes,69.3,8.4,37.4,27.5,48.0,36.9
+SECC328,Female,20,High School,Yes,No,74.4,3.7,64.9,72.9,69.2,52.1
+SECC329,Male,18,Graduate,Yes,No,84.1,7.5,31.3,52.8,28.1,37.9
+SECC330,Male,20,High School,Yes,Yes,44.3,13.0,45.6,60.1,61.9,55.0
+SECC331,Female,19,Postgraduate,Yes,No,87.2,6.3,82.9,71.6,69.6,62.4
+SECC332,Male,22,High School,Yes,No,96.0,7.8,65.0,59.0,75.1,66.1
+SECC333,Female,18,Postgraduate,Yes,No,60.4,13.2,36.7,54.8,50.6,48.8
+SECC334,Female,21,Graduate,Yes,No,67.3,,42.7,50.3,32.1,38.7
+SECC335,Male,20,Graduate,No,No,67.9,12.9,59.5,57.2,57.7,52.5
+SECC336,Male,18,Postgraduate,Yes,No,60.7,16.3,37.4,48.2,35.3,40.4
+SECC337,Male,21,Graduate,Yes,Yes,69.4,11.4,46.5,76.4,49.4,50.2
+SECC338,Male,20,High School,Yes,No,93.1,14.7,57.9,74.4,64.3,68.2
+SECC339,Male,21,High School,Yes,Yes,100.0,26.1,82.7,85.5,84.4,93.3
+SECC340,Male,21,High School,Yes,No,75.0,11.6,57.8,74.7,63.3,57.6
+SECC341,Male,21,Postgraduate,Yes,Yes,86.6,1.7,16.5,52.5,26.0,24.5
+SECC342,Female,20,Graduate,No,No,77.8,13.7,59.6,63.8,68.1,54.6
+SECC343,Male,18,High School,Yes,Yes,95.6,13.2,62.2,49.2,64.5,75.8
+SECC344,Female,18,High School,No,Yes,76.8,9.7,50.7,64.8,66.4,54.5
+SECC345,Female,20,Graduate,Yes,Yes,84.7,10.4,70.1,86.0,72.4,63.9
+SECC346,Male,19,Graduate,No,No,70.7,16.2,15.0,32.8,18.8,39.4
+SECC347,Female,21,High School,Yes,No,100.0,11.0,46.4,58.3,47.6,54.9
+SECC348,Male,20,Graduate,Yes,Yes,88.0,9.2,56.0,64.2,60.1,61.1
+SECC349,Female,22,Graduate,Yes,No,61.1,11.2,28.6,56.0,37.7,35.2
+SECC350,Male,18,Graduate,Yes,No,93.3,14.2,81.8,85.4,85.5,75.1
+SECC351,Female,19,High School,Yes,Yes,73.7,10.8,56.0,70.5,58.1,55.4
+SECC352,Female,21,Graduate,Yes,No,,15.6,69.3,,77.1,59.6
+SECC353,Female,18,High School,Yes,No,,3.8,44.3,57.1,60.0,44.1
+SECC354,Male,19,High School,Yes,Yes,80.0,14.6,71.9,72.3,68.3,70.3
+SECC355,Female,21,Graduate,Yes,No,83.9,22.3,74.4,64.4,63.9,82.0
+SECC356,Female,20,Graduate,No,Yes,77.2,13.7,53.6,,70.9,59.6
+SECC357,Female,21,High School,Yes,No,80.8,9.9,57.3,66.3,58.5,42.7
+SECC358,Female,20,Postgraduate,Yes,No,81.9,9.4,66.4,68.2,60.7,57.3
+SECC359,Male,22,High School,Yes,No,50.8,7.0,44.8,59.3,36.0,48.6
+SECC360,Male,22,Graduate,Yes,No,82.7,9.5,43.0,74.1,47.3,52.6
+SECC361,Female,22,Postgraduate,Yes,No,64.5,8.9,57.3,71.3,39.0,41.9
+SECC362,Female,18,Graduate,No,No,61.9,16.1,53.2,55.7,62.2,56.5
+SECC363,Female,20,Postgraduate,Yes,Yes,,5.7,79.9,69.8,62.5,58.2
+SECC364,Female,18,Graduate,Yes,Yes,72.2,12.2,46.3,54.7,64.9,47.0
+SECC365,Female,19,Graduate,Yes,No,67.8,9.0,55.2,79.8,43.0,46.1
+SECC366,Female,19,Graduate,Yes,Yes,91.8,16.4,78.3,91.0,67.4,77.6
+SECC367,Male,21,Graduate,Yes,Yes,57.9,4.1,42.4,60.8,45.8,29.0
+SECC368,Male,20,High School,Yes,Yes,67.8,14.9,47.4,49.4,54.9,47.2
+SECC369,Male,22,Graduate,Yes,No,70.5,17.1,55.4,56.1,57.0,56.4
+SECC370,Female,19,High School,Yes,Yes,79.3,17.4,69.3,77.2,71.2,69.3
+SECC371,Female,21,Postgraduate,Yes,Yes,79.1,4.2,61.3,53.8,41.0,50.3
+SECC372,Female,21,High School,No,Yes,70.9,18.1,71.0,72.6,65.8,62.8
+SECC373,Male,22,High School,Yes,Yes,87.8,15.0,63.5,71.4,59.9,70.1
+SECC374,Female,19,Postgraduate,Yes,No,80.5,5.9,59.3,83.8,51.7,45.8
+SECC375,Female,21,High School,Yes,Yes,57.7,12.3,55.9,62.0,59.5,61.2
+SECC376,Female,18,High School,Yes,No,64.9,18.5,77.1,64.1,65.1,57.1
+SECC377,Male,20,Graduate,Yes,No,74.9,13.0,57.0,63.8,41.5,46.5
+SECC378,Male,20,High School,Yes,Yes,64.6,6.8,37.6,34.7,22.4,35.7
+SECC379,Male,22,High School,Yes,No,82.1,16.3,89.0,79.3,70.4,82.9
+SECC380,Female,21,Graduate,Yes,No,73.6,16.5,36.8,56.4,51.7,50.9
+SECC381,Female,22,High School,Yes,No,79.0,16.8,61.7,61.3,59.4,64.0
+SECC382,Female,22,High School,Yes,Yes,92.3,1.4,84.6,83.9,82.4,68.2
+SECC383,Male,20,High School,Yes,Yes,56.6,5.6,27.8,30.8,36.3,24.5
+SECC384,Male,21,High School,Yes,No,57.5,7.1,36.9,42.6,44.2,31.6
+SECC385,Female,18,High School,Yes,No,56.8,1.0,16.9,48.6,30.3,13.5
+SECC386,Male,20,High School,Yes,No,75.6,9.4,45.0,49.1,47.0,38.2
+SECC387,Female,18,Graduate,Yes,No,91.7,17.7,54.1,55.9,67.9,65.9
+SECC388,Male,21,Graduate,Yes,Yes,73.6,7.4,64.3,72.2,62.5,51.4
+SECC389,Female,22,High School,Yes,No,49.7,13.2,48.2,69.8,50.2,46.8
+SECC390,Female,21,High School,No,No,50.9,3.3,37.6,43.7,29.0,19.8
+SECC391,Female,22,Postgraduate,Yes,No,56.4,2.2,27.5,20.3,14.5,19.6
+SECC392,Male,19,Graduate,Yes,Yes,70.1,17.8,50.3,67.3,57.9,57.0
+SECC393,Female,22,Graduate,Yes,Yes,69.4,7.4,40.0,43.0,46.8,48.9
+SECC394,Female,20,Graduate,Yes,No,78.5,14.2,46.8,69.4,56.2,55.7
+SECC395,Female,21,High School,Yes,No,75.7,4.3,63.7,61.9,58.8,56.0
+SECC396,Male,21,Postgraduate,Yes,No,88.2,19.7,53.0,55.9,49.5,57.0
+SECC397,Female,21,Postgraduate,No,Yes,72.0,15.6,55.5,65.5,71.9,62.6
+SECC398,Male,19,Postgraduate,Yes,Yes,67.5,10.8,61.6,61.6,56.9,50.5
+SECC399,Male,21,High School,Yes,No,83.7,14.9,59.8,63.3,56.5,57.6
+SECC400,Female,21,High School,Yes,No,55.9,2.9,36.9,56.7,48.3,30.8
+SECC401,Female,22,High School,Yes,No,79.5,15.9,48.4,57.2,48.9,50.0
+SECC402,Male,20,High School,No,No,78.0,10.0,65.5,72.1,46.7,48.6
+SECC403,Male,20,High School,No,No,78.1,12.1,71.5,72.8,74.3,57.1
+SECC404,Female,20,Graduate,No,No,91.7,7.8,48.2,54.8,48.7,37.4
+SECC405,Female,18,High School,Yes,No,71.5,9.7,67.2,59.6,57.6,49.0
+SECC406,Male,18,Postgraduate,Yes,No,97.5,13.5,42.9,49.4,56.2,57.9
+SECC407,Female,18,High School,Yes,No,73.0,11.9,53.5,62.7,62.0,45.2
+SECC408,Female,21,High School,Yes,No,65.7,16.0,68.5,65.9,63.9,54.0
+SECC409,Female,20,,Yes,No,67.8,6.0,21.8,21.9,17.9,32.2
+SECC410,Male,22,Graduate,Yes,No,58.3,10.1,38.6,42.1,39.0,33.2
+SECC411,Female,21,High School,Yes,No,61.1,5.4,27.3,37.7,28.9,28.3
+SECC412,Female,18,Graduate,No,No,69.9,15.2,23.6,50.3,38.5,42.9
+SECC413,Female,18,High School,Yes,No,79.1,2.2,48.7,42.1,46.8,42.7
+SECC414,Female,19,High School,No,No,72.5,18.5,45.8,57.4,46.2,45.3
+SECC415,Male,22,Graduate,Yes,No,85.6,16.4,59.1,69.5,56.1,60.7
+SECC416,Male,18,High School,Yes,No,89.6,7.7,36.6,76.9,75.9,44.2
+SECC417,Male,18,Graduate,Yes,No,96.7,23.8,67.0,70.0,85.9,92.1
+SECC418,Male,18,High School,Yes,Yes,87.8,18.8,82.1,72.0,89.3,74.0
+SECC419,Male,20,Graduate,Yes,No,90.7,15.2,51.7,68.4,48.9,52.8
+SECC420,Male,22,Graduate,Yes,No,61.4,14.5,65.0,54.7,77.0,53.5
+SECC421,Female,21,High School,Yes,Yes,72.9,10.3,48.7,47.6,49.8,41.8
+SECC422,Female,20,High School,No,No,62.7,8.0,49.6,49.4,43.2,47.6
+SECC423,Female,18,Graduate,Yes,No,74.6,11.3,32.6,68.3,36.8,53.9
+SECC424,Female,19,Graduate,Yes,Yes,63.1,13.6,40.7,41.8,28.0,39.8
+SECC425,Male,20,Graduate,Yes,No,70.2,9.6,41.3,53.1,36.9,33.9
+SECC426,Male,19,Graduate,Yes,No,95.1,6.0,41.3,70.4,61.4,38.9
+SECC427,Male,21,Graduate,Yes,No,77.7,16.7,63.0,87.2,72.2,65.2
+SECC428,Male,22,High School,Yes,Yes,88.3,19.4,73.7,76.4,82.0,77.4
+SECC429,Male,19,Graduate,Yes,No,67.2,10.5,40.3,46.7,24.5,33.9
+SECC430,Female,19,High School,Yes,No,78.6,15.3,66.0,80.9,58.1,64.1
+SECC431,Female,18,Graduate,Yes,No,71.4,7.2,27.4,38.7,34.6,34.1
+SECC432,Female,21,High School,Yes,Yes,83.1,8.0,59.3,76.0,69.5,61.7
+SECC433,Male,20,High School,No,No,88.2,6.8,47.0,54.4,65.2,48.5
+SECC434,Female,19,Graduate,Yes,No,85.9,1.0,36.6,46.0,41.6,29.9
+SECC435,Female,19,Graduate,Yes,No,83.6,14.4,59.5,70.5,62.5,64.4
+SECC436,Male,18,Graduate,Yes,No,79.8,9.1,57.2,48.9,26.0,45.1
+SECC437,Male,20,Graduate,Yes,No,60.9,7.7,46.8,46.5,30.9,40.9
+SECC438,Female,21,Postgraduate,Yes,No,70.2,1.0,30.8,52.6,51.3,36.1
+SECC439,Male,19,Postgraduate,Yes,Yes,83.4,3.8,40.4,64.5,44.8,36.9
+SECC440,Female,18,Postgraduate,Yes,No,87.5,17.1,55.8,67.0,56.8,54.6
+SECC441,Male,20,Graduate,Yes,No,77.5,7.5,43.2,60.9,66.0,43.9
+SECC442,Male,21,Graduate,Yes,No,87.2,13.4,60.6,71.5,71.6,58.1
+SECC443,Female,19,Graduate,No,No,83.0,5.6,51.8,58.9,61.3,52.9
+SECC444,Male,19,Graduate,Yes,No,95.1,20.8,59.5,84.0,73.7,75.0
+SECC445,Male,18,High School,Yes,No,77.6,9.5,47.2,65.4,49.8,53.5
+SECC446,Male,21,Graduate,No,No,65.4,8.6,20.2,66.5,35.5,34.5
+SECC447,Male,22,High School,Yes,Yes,84.5,24.1,65.7,70.9,83.4,80.4
+SECC448,Female,21,High School,Yes,No,42.3,17.0,43.7,50.0,47.3,48.7
+SECC449,Male,20,Postgraduate,Yes,No,85.2,12.4,65.6,80.7,77.1,68.0
+SECC450,Male,21,High School,Yes,No,37.6,9.3,74.8,66.6,61.7,49.8
+SECC451,Female,19,Graduate,Yes,No,56.5,9.2,53.4,53.5,40.0,48.8
+SECC452,Female,18,Graduate,Yes,Yes,82.5,,61.9,63.2,66.9,65.1
+SECC453,Male,19,High School,Yes,Yes,90.0,15.4,71.8,87.9,80.8,74.5
+SECC454,Female,21,Postgraduate,Yes,No,72.6,14.4,81.6,75.6,61.2,61.6
+SECC455,Male,21,High School,Yes,No,68.5,17.8,57.5,58.3,37.4,56.9
+SECC456,Female,22,Postgraduate,Yes,Yes,91.8,10.9,50.2,66.7,52.1,63.6
+SECC457,Female,22,Graduate,Yes,Yes,75.5,24.0,77.5,80.7,73.1,79.5
+SECC458,Female,19,High School,No,No,96.9,9.3,33.9,51.8,49.1,53.3
+SECC459,Male,18,High School,Yes,No,77.5,19.9,58.0,50.8,61.1,51.8
+SECC460,Male,19,High School,Yes,Yes,80.4,12.5,50.5,47.1,71.1,57.7
+SECC461,Female,22,High School,Yes,Yes,95.2,16.1,60.9,57.9,52.8,65.5
+SECC462,Female,22,High School,Yes,No,73.7,5.7,38.0,42.8,43.5,33.4
+SECC463,Male,18,Postgraduate,Yes,Yes,57.8,3.2,29.3,42.1,33.1,40.7
+SECC464,Male,18,High School,No,No,65.5,7.9,22.3,30.2,20.1,25.5
+SECC465,Male,20,Postgraduate,Yes,No,70.6,12.7,33.1,44.4,39.6,38.3
+SECC466,Female,21,High School,Yes,Yes,,10.0,51.5,48.7,32.8,43.3
+SECC467,Male,22,Postgraduate,Yes,No,71.9,4.5,52.3,54.9,61.6,35.1
+SECC468,Female,21,High School,Yes,Yes,76.6,9.7,83.4,92.0,74.8,66.8
+SECC469,Female,19,Graduate,Yes,Yes,91.1,7.3,68.6,80.6,88.7,73.7
+SECC470,Female,18,Graduate,Yes,No,,1.0,46.1,51.9,41.4,32.5
+SECC471,Male,21,High School,Yes,No,74.5,12.4,58.6,61.6,67.4,52.6
+SECC472,Female,20,Postgraduate,Yes,No,73.0,15.0,46.7,54.0,48.7,56.9
+SECC473,Female,22,High School,No,Yes,77.2,10.2,51.5,62.0,51.3,59.6
+SECC474,Male,20,Graduate,Yes,Yes,83.6,1.3,69.7,69.7,54.3,56.5
+SECC475,Female,20,Graduate,Yes,No,67.8,11.7,54.9,59.7,62.4,49.8
+SECC476,Female,19,,Yes,No,63.0,9.4,55.3,57.0,50.5,45.1
+SECC477,Female,18,High School,Yes,No,92.9,23.1,57.7,58.9,65.9,66.1
+SECC478,Female,22,High School,No,Yes,66.3,1.6,39.4,50.8,37.2,29.6
+SECC479,Male,22,High School,Yes,No,60.4,9.3,66.1,65.8,47.1,44.0
+SECC480,Female,18,High School,Yes,No,92.6,25.2,97.4,88.2,100.0,91.7
+SECC481,Female,21,High School,Yes,No,82.1,13.6,59.5,79.7,58.4,54.9
+SECC482,Male,19,Postgraduate,No,Yes,65.6,17.1,72.6,67.7,83.9,62.5
+SECC483,Female,20,,Yes,No,78.9,11.7,56.6,65.1,55.2,55.6
+SECC484,Male,22,Graduate,Yes,Yes,86.7,13.9,61.9,69.1,66.8,67.1
+SECC485,Female,22,High School,Yes,No,79.9,14.4,48.6,61.2,44.5,60.5
+SECC486,Female,18,High School,Yes,No,82.2,6.9,50.4,60.3,50.4,44.2
+SECC487,Male,19,Graduate,No,No,57.0,13.0,44.7,52.2,42.8,44.0
+SECC488,Male,22,High School,Yes,No,81.6,5.9,56.1,73.9,74.4,56.0
+SECC489,Male,22,High School,Yes,No,68.8,10.3,36.6,63.4,44.3,40.5
+SECC490,Female,18,Graduate,Yes,No,73.7,13.5,55.5,68.3,74.3,62.2
+SECC491,Male,22,Graduate,No,No,90.5,10.9,74.0,81.5,77.1,72.3
+SECC492,Female,20,Postgraduate,Yes,No,93.9,,64.3,62.7,76.4,66.5
+SECC493,Male,20,High School,Yes,Yes,94.4,7.5,52.3,68.0,54.5,55.0
+SECC494,Female,18,Graduate,No,No,92.5,7.3,68.6,62.9,83.3,61.5
+SECC495,Female,21,High School,Yes,No,73.4,8.6,51.0,67.2,46.6,40.2
+SECC496,Male,21,High School,No,No,84.1,8.4,71.8,90.3,62.6,57.8
+SECC497,Female,21,Graduate,Yes,No,76.2,7.9,29.7,42.7,21.6,29.4
+SECC498,Female,21,High School,Yes,No,75.8,5.0,49.3,41.1,69.2,40.1
+SECC499,Male,22,Graduate,Yes,Yes,68.5,9.2,21.4,36.6,34.2,36.2
+SECC500,Male,22,Graduate,Yes,No,78.3,1.9,48.1,57.3,33.4,43.6
+SECC305,Female,21,Graduate,Yes,No,89.9,9.7,54.7,66.4,50.1,57.6
+SECC341,Male,21,Postgraduate,Yes,Yes,86.6,1.7,16.5,52.5,26.0,24.5
+SECC048,Female,22,High School,Yes,Yes,65.9,14.0,52.7,66.7,72.1,63.2
+SECC068,Female,20,Postgraduate,Yes,No,66.7,11.9,49.2,55.7,50.7,46.3
+SECC480,Female,18,High School,Yes,No,92.6,25.2,97.4,88.2,100.0,91.7
+SECC486,Female,18,High School,Yes,No,82.2,6.9,50.4,60.3,50.4,44.2
+SECC311,Male,21,High School,Yes,No,79.1,8.6,59.0,80.8,65.8,56.0
+SECC032,Female,20,High School,Yes,No,63.8,10.9,51.1,52.2,51.6,42.5
+SECC250,Male,20,Graduate,Yes,Yes,60.9,,43.7,57.3,42.7,32.5
+SECC091,Female,21,High School,Yes,No,65.5,10.0,55.3,68.6,54.9,42.8
